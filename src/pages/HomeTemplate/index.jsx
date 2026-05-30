@@ -1,7 +1,13 @@
-import React from 'react'
-
+import {Outlet} from 'react-router-dom'
+import Header from './Component/Header'
+import Footer from './Component/Footer'
 export default function HomeTemplate() {
   return (
-    <div>Hello</div>
+   <>
+    <Header/>
+    <div>Home template</div>
+    <Outlet/>
+    <Footer/>
+    </>
   )
 }
